@@ -1,0 +1,10 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-E30OM28.Inv_Project"
+  DTS:DTSID="{140DE9C3-99E2-47C2-B5AD-79630245ED21}"
+  DTS:CreationName="ADO.NET:System.Data.OleDb.OleDbConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=DESKTOP-E30OM28;Initial Catalog=Inv_Project;Provider=MSOLEDBSQL19.1;Persist Security Info=False;Integrated Security=SSPI;Use Encryption for Data=Optional;Trust Server Certificate=True;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
